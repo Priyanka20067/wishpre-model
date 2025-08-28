@@ -1,0 +1,72 @@
+# Python virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# Python bytecode and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python installer and temporary files
+*.exe
+*.msi
+*.log
+*.tmp
+*.bak
+
+# Dependency management
+pip-wheel-metadata/
+*.pip
+requirements.txt.bak
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+
+# Environment variables and secrets
+.env
+*.env
+*.secret
+*.key
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.log.*
+*.tmp
+
+# Python-specific Windows files
+*.pyd
+*.dll
+*.pdb
+
+# Project-specific directories (add your own if needed)
+/temp/
+/logs/
+/data/
